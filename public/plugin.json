@@ -1,0 +1,21 @@
+{
+  "main": "index.html",
+  "preload": "preload/services.js",
+  "logo": "logo.png",
+  "development": {
+    "main": "http://localhost:5173"
+  },
+  "features": [
+    {
+      "code": "timezone",
+      "explain": "时区转换 - 将当前时间转换为世界各地时区时间",
+      "cmds": [
+        "时区转换",
+        "时区",
+        "timezone",
+        "世界时间",
+        "时间转换"
+      ]
+    }
+  ]
+}
